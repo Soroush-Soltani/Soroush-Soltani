@@ -1,16 +1,38 @@
-## Hi there 👋
+# Soroush Soltani
 
-<!--
-**Soroush-Soltani/Soroush-Soltani** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Investment Analyst in Training
 
-Here are some ideas to get you started:
+Focused on:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Valuation
+- Economics
+- Capital Allocation
+- Financial Data Analysis
+
+Currently:
+
+- Completing Aswath Damodaran's Valuation Program
+- Building DCF Valuation Models
+- Studying Economics and Capital Allocation
+- Preparing for Germany's investment and finance job market
+
+Long-term Goal:
+
+Become an Investment Manager and Capital Allocator.
+
+---
+
+## Current Projects
+
+Coming Soon
+
+- DCF Valuation Series
+- Macro Research Notes
+- Market Analysis Dashboard
+
+## Connect
+
+- Email: Soroushsoltani100@gmail.com
+- Telegram: @Newzad
+
+
